@@ -6,10 +6,10 @@ export default function Home() {
     <main className="flex min-h-screen flex-col items-center justify-center p-4 sm:p-8 md:p-12">
       <div className="w-full max-w-4xl space-y-8">
         <header className="text-center">
-          <div className="inline-flex items-center gap-3 mb-2 text-primary">
+        <div className="inline-flex items-center gap-3 mb-2 text-primary">
             <HeartPulse className="h-10 w-10" />
-            <h1 className="font-headline text-4xl md:text-5xl font-bold tracking-tight">
-              Visual BMI
+            <h1 className="font-headline text-4xl md:text-5xl font-light tracking-tight">
+              Visual <span className="font-bold">BMI</span>
             </h1>
           </div>
           <p className="text-muted-foreground text-lg">

@@ -85,7 +85,7 @@ export function VisualBmiCalculator() {
       color = "text-blue-500";
     } else if (bmi < 25) {
       category = "Normal weight";
-      color = "text-green-500";
+      color = "text-green-600";
     } else if (bmi < 30) {
       category = "Overweight";
       color = "text-yellow-500";
@@ -122,7 +122,7 @@ export function VisualBmiCalculator() {
     <div className="space-y-8">
       <Card className="shadow-lg">
         <CardHeader>
-          <CardTitle className="flex items-center gap-2 text-2xl">
+          <CardTitle className="flex items-center gap-2 text-xl">
             <Calculator className="text-primary"/>
             BMI Calculator
           </CardTitle>
@@ -159,7 +159,7 @@ export function VisualBmiCalculator() {
                   )}
                 />
               </div>
-              <Button type="submit" className="w-full md:w-auto" disabled={!form.formState.isValid}>
+              <Button type="submit" className="w-full" size="lg" disabled={!form.formState.isValid}>
                 Calculate BMI
               </Button>
             </form>
@@ -174,9 +174,9 @@ export function VisualBmiCalculator() {
               <CardHeader>
                 <CardTitle>Your Result</CardTitle>
               </CardHeader>
-              <CardContent className="text-center space-y-4">
-                <p className="text-6xl font-bold tracking-tighter">{bmiResult.bmi.toFixed(1)}</p>
-                <p className={cn("text-2xl font-semibold", bmiResult.color)}>{bmiResult.category}</p>
+              <CardContent className="text-center space-y-2">
+                <p className="text-7xl font-bold tracking-tighter">{bmiResult.bmi.toFixed(1)}</p>
+                <p className={cn("text-xl font-semibold", bmiResult.color)}>{bmiResult.category}</p>
               </CardContent>
             </Card>
 
@@ -186,7 +186,7 @@ export function VisualBmiCalculator() {
 
         <Card className="shadow-lg animate-in fade-in-0 zoom-in-95 duration-500 delay-150">
           <CardHeader>
-            <CardTitle className="flex items-center gap-2">
+            <CardTitle className="flex items-center gap-2 text-xl">
               <Sparkles className="text-primary"/>
               AI-Powered Health Advice
             </CardTitle>

@@ -4,10 +4,10 @@ import { Bar, BarChart, CartesianGrid, Cell, ReferenceLine, ResponsiveContainer,
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 
 const chartData = [
-    { name: 'Underweight', range: 18.5, color: 'hsl(210 90% 70%)' },
-    { name: 'Normal', range: 24.9, color: 'hsl(147 80% 40%)' },
-    { name: 'Overweight', range: 29.9, color: 'hsl(40 90% 70%)' },
-    { name: 'Obese', range: 40, color: 'hsl(0 90% 70%)' },
+    { name: 'Underweight', range: 18.5, color: 'hsl(210, 80%, 70%)' },
+    { name: 'Normal', range: 24.9, color: 'hsl(147, 70%, 50%)' },
+    { name: 'Overweight', range: 29.9, color: 'hsl(45, 90%, 60%)' },
+    { name: 'Obese', range: 40, color: 'hsl(0, 80%, 70%)' },
 ];
 
 interface BmiChartProps {
